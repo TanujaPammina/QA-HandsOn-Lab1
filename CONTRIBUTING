@@ -1,0 +1,17 @@
+# Contributing Guidelines
+
+## Definition of Done (DoD)
+
+- All test cases executed.
+- Expected and actual results documented.
+- Bugs logged as GitHub Issues.
+- Issues reviewed and verified.
+- Documentation updated.
+
+## Issue Reporting Format
+
+1. Title
+2. Steps to Reproduce
+3. Expected Result
+4. Actual Result
+5. Severity
